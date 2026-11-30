@@ -11,7 +11,9 @@ project:
   name: chen-dalang-15-moments-lean
   description: 'Lean 4 formalization of selected results from Chen and Dalang (2015): heat-kernel resolvents,
     full nonnegative-data random-field existence and uniqueness, exact quasilinear second moments and
-    growth indices. The stochastic scope is p = 2, with lower-growth conclusions for every real p >= 2.'
+    growth indices. The stochastic scope is p = 2, except that the lower growth bound and the infinite-index
+    conclusions hold for every real p >= 2; the finite upper growth bound and the exact growth indices are
+    second-moment (p = 2) results.'
   authors:
   - Le Chen
   responsible_maintainers:
@@ -23,7 +25,7 @@ sources:
   - Le Chen
   - Robert C. Dalang
   id: arXiv:1307.0600v3
-  type: journal article
+  type: paper
   location: https://doi.org/10.1214/14-AOP954
   relationship: formalizes
   note: Ann. Probab. 43(6) (2015), 3006–3051. The public v3 is the publisher reprint; the author manuscript
@@ -52,8 +54,9 @@ status:
     the development constructs an actual Walsh integral and full random-field solutions, including L2
     continuity of the integral, and proves a.s. uniqueness separately at each positive-time space point.
     It derives second-moment bounds and the exact quasilinear formula under the stated coefficient-square
-    identity. Growth conclusions cover Theorem 2.12(1) for every real p >= 2 and its applicable infinite-index
-    branches, parts (2)-(3) at p = 2, and Proposition 2.14 at p = 2. Signed-data existence, higher-p upper
+    identity. Growth conclusions cover Theorem 2.12(1), with its infinite-index branch, for every real
+    p >= 2; part (2) and the finite branch of part (3) at p = 2, with the infinite-index branch of part (3)
+    for every real p >= 2; and Proposition 2.14 at p = 2. Signed-data existence, higher-p upper
     bounds, two-point stochastic formulas, pathwise continuity and full-paper coverage are excluded.'
   sorry_count: 0
   sorry_in_definitions: 0

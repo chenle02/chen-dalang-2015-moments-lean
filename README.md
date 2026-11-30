@@ -38,6 +38,13 @@ used during development. The selected statements were cross-checked in both;
 Appendix A.1 sign correction. Manuscript files retain their separate rights and
 are linked rather than redistributed under this code's Apache-2.0 license.
 
+Formalizing the paper also showed that three printed statements outside the 16
+compared ones need a correction, and Lean proves that each fails as printed
+([claims.yaml](claims.yaml), ERRATA E2 to E4): Lemma A.8, which evaluates the
+Bertini–Cancrini integral (2.32), needs x ≠ y; display (2.27) of Corollary 2.5,
+printed for all τ ≥ t > 0, fails at t = 1, τ = 2 and x = y = 0; and the infimum
+in Lemma A.2 is 0, not (b − a) log(b − a).
+
 ## Build and verify
 
 Lean v4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 are pinned.

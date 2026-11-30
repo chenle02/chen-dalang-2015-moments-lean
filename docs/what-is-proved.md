@@ -1,10 +1,12 @@
 # What is proved
 
 This is a selected-result formalization of Chen and Dalang (2015), not the entire
-paper. The selected Comparator entry contains exactly 16 statements. All proof
-code remains in this repository; its 200 other declared support claims are not
-advertised as separately compared statements. Source-bound receipts identify
-the exact verified revision and audit scope.
+paper. The selected Comparator entry contains exactly 16 statements. The proofs
+are in this repository, apart from what they import from Mathlib and from the
+two pinned libraries RoughHeatKernel and WalshIntegral. The repository's 200
+other declared support claims are not advertised as separately compared
+statements. Source-bound receipts identify the exact verified revision and audit
+scope.
 
 ## Notation and interpretation
 
