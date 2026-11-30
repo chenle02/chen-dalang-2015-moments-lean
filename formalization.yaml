@@ -12,8 +12,8 @@ project:
   description: 'Lean 4 formalization of selected results from Chen and Dalang (2015): heat-kernel resolvents,
     full nonnegative-data random-field existence and uniqueness, exact quasilinear second moments and
     growth indices. The stochastic scope is p = 2, except that the lower growth bound and the infinite-index
-    conclusions hold for every real p >= 2; the finite upper growth bound and the exact growth indices are
-    second-moment (p = 2) results.'
+    conclusions hold for every real p >= 2; the finite upper growth bound and the exact growth indices
+    are second-moment (p = 2) results.'
   authors:
   - Le Chen
   responsible_maintainers:
@@ -55,9 +55,9 @@ status:
     continuity of the integral, and proves a.s. uniqueness separately at each positive-time space point.
     It derives second-moment bounds and the exact quasilinear formula under the stated coefficient-square
     identity. Growth conclusions cover Theorem 2.12(1), with its infinite-index branch, for every real
-    p >= 2; part (2) and the finite branch of part (3) at p = 2, with the infinite-index branch of part (3)
-    for every real p >= 2; and Proposition 2.14 at p = 2. Signed-data existence, higher-p upper
-    bounds, two-point stochastic formulas, pathwise continuity and full-paper coverage are excluded.'
+    p >= 2; part (2) and the finite branch of part (3) at p = 2, with the infinite-index branch of part
+    (3) for every real p >= 2; and Proposition 2.14 at p = 2. Signed-data existence, higher-p upper bounds,
+    two-point stochastic formulas, pathwise continuity and full-paper coverage are excluded.'
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -65,9 +65,9 @@ status:
   - Quot.sound
   - propext
   evidence:
-    commit: d96f52ea0a7932aef31b626d5756727e885814f3
-    gate_receipt: .lean-receipts/d96f52ea0a79-systemd-user-chen-dalang-palomar-modules-20261028.service-d8216de8a9544a9ea35af9bedf4fa7ad-h-2db2e0fa6029.json
-    comparator_receipt: .lean-receipts/d96f52ea0a79-comparator.json
+    commit: 079f9df7c1d80879bf9e7b40efd3fe9f268174d4
+    gate_receipt: .lean-receipts/079f9df7c1d8-systemd-user-chen-dalang-15-moments-lean-verify-20261130.service-6b58bbb32a30473a855c2fc36f147fcf-h-f985343177f7.json
+    comparator_receipt: .lean-receipts/079f9df7c1d8-comparator.json
   main_results:
   - comparator_config: comparator/config-chen-dalang-2015.json
     declaration: ChenDalang2015.P2K_L_closed_form
