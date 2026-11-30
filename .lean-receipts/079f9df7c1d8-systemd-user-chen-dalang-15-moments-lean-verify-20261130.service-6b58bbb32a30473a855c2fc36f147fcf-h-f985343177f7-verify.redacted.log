@@ -1,0 +1,523 @@
+commit: 079f9df7c1d80879bf9e7b40efd3fe9f268174d4
+lean-toolchain: leanprover/lean4:v4.35.0
+checker: verify.sh (lake build CD2015Solution ChenDalang15.Axioms; #print axioms)
+challenge-defs: PASS (4 Mathlib imports; 3 exact shared blocks)
+lean-pkg-build: begin
+⚠ [9055/9129] Replayed RoughHeatKernel.ChenDalang
+warning: RoughHeatKernel/ChenDalang.lean:165:24: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9077/9137] Built ChenDalang15.Defs (2.0s)
+✔ [9078/9137] Built ChenDalang15.Beta (2.2s)
+✔ [9079/9137] Built ChenDalang15.Phi (2.8s)
+✔ [9080/9137] Built ChenDalang15.GrowthDefs (2.9s)
+✔ [9081/9137] Built ChenDalang15.Eac (2.0s)
+✔ [9082/9137] Built ChenDalang15.TwoPoint (2.9s)
+✔ [9083/9137] Built ChenDalang15.ErfFacts (3.1s)
+✔ [9084/9137] Built ChenDalang15.ErfSeries (3.7s)
+✔ [9085/9137] Built ChenDalang15.Kernel (6.7s)
+✔ [9086/9137] Built ChenDalang15.GrowthIndex (5.2s)
+✔ [9087/9137] Built ChenDalang15.PhiE (5.1s)
+✔ [9088/9137] Built ChenDalang15.S4GaussianMargin (9.5s)
+✔ [9089/9137] Built ChenDalang15.StochDefs (14s)
+✔ [9090/9137] Built ChenDalang15.Resolvent (12s)
+✔ [9091/9137] Built ChenDalang15.HeatCausalKernel (13s)
+✔ [9092/9137] Built ChenDalang15.EacProps (27s)
+✔ [9093/9137] Built ChenDalang15.ExExpLower (27s)
+✔ [9094/9137] Built ChenDalang15.KernelK (22s)
+✔ [9095/9137] Built ChenDalang15.S4WeightedKernel (22s)
+✔ [9096/9137] Built ChenDalang15.IntBC (32s)
+✔ [9097/9137] Built ChenDalang15.Summability (25s)
+✔ [9098/9137] Built ChenDalang15.StochBridge (26s)
+✔ [9099/9137] Built ChenDalang15.IntGG (32s)
+✔ [9100/9137] Built ChenDalang15.KClosed (6.4s)
+✔ [9101/9137] Built ChenDalang15.PicardSummability (5.3s)
+✔ [9102/9137] Built ChenDalang15.NonAdaptedFixture (5.7s)
+✔ [9103/9137] Built ChenDalang15.KConv (7.0s)
+✔ [9104/9137] Built ChenDalang15.H (4.6s)
+✔ [9105/9137] Built ChenDalang15.GrowthUpper (13s)
+✔ [9106/9137] Built ChenDalang15.IntHG (14s)
+✔ [9107/9137] Built ChenDalang15.GrowthLower (14s)
+✔ [9108/9137] Built ChenDalang15.GrowthTheorem (7.8s)
+✔ [9109/9137] Built ChenDalang15.TPLebesgue (9.2s)
+✔ [9110/9137] Built ChenDalang15.ExExpEnvelope (9.5s)
+✔ [9111/9137] Built ChenDalang15.TPDelta (10s)
+✔ [9112/9137] Built ChenDalang15.MomentBridge (3.5s)
+✔ [9113/9137] Built ChenDalang15.S1Glue (5.6s)
+✔ [9114/9137] Built ChenDalang15.LConv (5.8s)
+✔ [9115/9137] Built ChenDalang15.PicardDefs (5.6s)
+✔ [9116/9137] Built ChenDalang15.MomentTheorems (7.1s)
+✔ [9117/9137] Built ChenDalang15.ItoIdentity (7.0s)
+✔ [9118/9137] Built ChenDalang15.PicardStepConstruction (4.5s)
+✔ [9119/9137] Built ChenDalang15.PicardMajorant (4.3s)
+✔ [9120/9137] Built ChenDalang15.SolutionMoments (7.9s)
+✔ [9121/9137] Built ChenDalang15.S4IntegralIncrements (6.4s)
+✔ [9122/9137] Built ChenDalang15.S4CompactMajorant (5.4s)
+✔ [9123/9137] Built ChenDalang15.PicardVariance (4.7s)
+✔ [9124/9137] Built ChenDalang15.PicardMoments (5.1s)
+✔ [9125/9137] Built ChenDalang15.S5GrowthConsequences (5.6s)
+✔ [9126/9137] Built ChenDalang15.PicardIteration (4.1s)
+✔ [9127/9137] Built ChenDalang15.PicardDifferences (4.7s)
+✔ [9128/9137] Built ChenDalang15.PicardSolution (4.4s)
+✔ [9129/9137] Built ChenDalang15.PicardStepStability (4.8s)
+✔ [9130/9137] Built ChenDalang15.PicardLimit (5.4s)
+✔ [9131/9137] Built ChenDalang15.PicardExistence (3.5s)
+✔ [9132/9137] Built ChenDalang15.S4SolutionContinuity (4.2s)
+✔ [9133/9137] Built ChenDalang15.S5Headlines (5.3s)
+✔ [9134/9137] Built ChenDalang15.S5MomentHeadline (3.5s)
+ℹ [9135/9137] Built ChenDalang15.Axioms (3.6s)
+info: ChenDalang15/Axioms.lean:43:0: 'ChenDalang15.G_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:44:0: 'ChenDalang15.integral_rpow_mul_sub_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:45:0: 'ChenDalang15.L_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:46:0: 'ChenDalang15.L_eq_L_zero_mul_BCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:47:0: 'ChenDalang15.summable_BCoeff_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:48:0: 'ChenDalang15.Phi_eq_erf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:49:0: 'ChenDalang15.hasSum_pow_div_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:50:0: 'ChenDalang15.integral_exp_mul_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:51:0: 'ChenDalang15.integral_exp_mul_Phi_false_of_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:52:0: 'ChenDalang15.hasSum_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:53:0: 'ChenDalang15.K_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:54:0: 'ChenDalang15.K_conv_L_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:55:0: 'ChenDalang15.one_conv_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:56:0: 'ChenDalang15.integral_G_mul_G_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:57:0: 'ChenDalang15.integral_G_div_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:58:0: 'ChenDalang15.integral_G_div_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:59:0: 'ChenDalang15.integral_G_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:60:0: 'ChenDalang15.integral_integral_G_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:61:0: 'ChenDalang15.integral_integral_G_mul_G_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:62:0: 'ChenDalang15.integral_H_add_one_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:63:0: 'ChenDalang15.integral_one_conv_K_add_one_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:64:0: 'ChenDalang15.L2_IntHG_BC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:65:0: 'ChenDalang15.L2_IntHG_BC_t_zero_junk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:66:0: 'ChenDalang15.L2_TP_Delta_BC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:67:0: 'ChenDalang15.L2_TP_Delta_BC_false_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:68:0: 'ChenDalang15.T2_Growth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:69:0: 'ChenDalang15.T2_Growth_lower_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:70:0: 'ChenDalang15.T2_Growth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:71:0: 'ChenDalang15.L2_Growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:72:0: 'ChenDalang15.L2_pLbd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:73:0: 'ChenDalang15.L2_MaxGGE' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:74:0: 'ChenDalang15.L2_InDt_G_J0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:75:0: 'ChenDalang15.L2_InDt_G_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:76:0: 'ChenDalang15.upperGrowthIndex_le_piecewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:77:0: 'ChenDalang15.exExp_lowerIndex_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:78:0: 'ChenDalang15.exExp_growth_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:79:0: 'ChenDalang15.C2_SecMom_Lebesgue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:80:0: 'ChenDalang15.C2_TP_Lebesgue_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:81:0: 'ChenDalang15.C2_TP_Lebesgue_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:82:0: 'ChenDalang15.C2_TP_Lebesgue_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:83:0: 'ChenDalang15.C2_TP_Lebesgue_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:84:0: 'ChenDalang15.C2_SecMom_Delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:85:0: 'ChenDalang15.C2_TP_Delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:86:0: 'ChenDalang15.integral_exp_mul_abs_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:87:0: 'ChenDalang15.strictConvexOn_Eac' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:88:0: 'ChenDalang15.Eac_le_exp_neg_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:89:0: 'ChenDalang15.Eac_deriv2_zero_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:90:0: 'ChenDalang15.logRel_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:91:0: 'ChenDalang15.logRel_sInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:92:0: 'ChenDalang15.logRel_inf_claim_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:93:0: 'ChenDalang15.logRel_lim_claim_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:94:0: 'ChenDalang15.logRel_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:95:0: 'ChenDalang15.J0_exp_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:96:0: 'ChenDalang15.exExp_envelope_of_secondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:97:0: 'ChenDalang15.P2_Ex_Exp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:98:0: 'ChenDalang15.P2_Ex_Exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:99:0: 'ChenDalang15.L2_MaxGGE_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:100:0: 'ChenDalang15.G_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:101:0: 'ChenDalang15.one_div_le_log_div_div_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:102:0: 'ChenDalang15.logRel_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:103:0: 'ChenDalang15.Eac_zero_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:104:0: 'ChenDalang15.integrable_exp_mul_abs_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:105:0: 'ChenDalang15.Eac_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:106:0: 'ChenDalang15.Eac_hasDerivAt_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:107:0: 'ChenDalang15.exp_mul_abs_le_Eac' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:108:0: 'ChenDalang15.Eac_lt_exp_add_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:109:0: 'ChenDalang15.Phi_mul_sqrt_Eac_two_mul_le_Eac' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:110:0: 'ChenDalang15.Eac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:111:0: 'ChenDalang15.Eac_zero_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:112:0: 'ChenDalang15.isLeast_Eac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:113:0: 'ChenDalang15.one_lt_Eac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:114:0: 'ChenDalang15.antitoneOn_Eac_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:115:0: 'ChenDalang15.monotoneOn_Eac_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:116:0: 'ChenDalang15.Eac_le_Eac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:117:0: 'ChenDalang15.isGreatest_Eac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:118:0: 'ChenDalang15.Eac_zero_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:119:0: 'ChenDalang15.Eac_hasDerivAt_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:120:0: 'ChenDalang15.Eac_deriv2_zero_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:121:0: 'ChenDalang15.Eac_hasDerivAt_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:122:0: 'ChenDalang15.monotoneOn_Eac_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:123:0: 'ChenDalang15.antitoneOn_Eac_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:124:0: 'ChenDalang15.MomentBridge.stConv_J0_sq_K_eq_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:125:0: 'ChenDalang15.MomentBridge.lintegral_J0_sq_K_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:126:0: 'ChenDalang15.MomentBridge.integrable_J0_sq_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:127:0: 'ChenDalang15.T2_Growth_upper_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:128:0: 'ChenDalang15.P2_Ex_Exp_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:129:0: 'ChenDalang15.L2_InDt_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:130:0: 'ChenDalang15.L2_InDt_L0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:131:0: 'ChenDalang15.L2_InDt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:132:0: 'ChenDalang15.L2_InDt_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:133:0: 'ChenDalang15.L2_InDt_L0_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:134:0: 'ChenDalang15.L2_InDt_tempered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:135:0: 'ChenDalang15.L2_InDt_stConv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:136:0: 'ChenDalang15.S1Glue.integrable_exp_neg_sq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:137:0: 'ChenDalang15.S1Glue.isGaussianTempered_of_integrable_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:138:0: 'ChenDalang15.T2_Growth_lower_all_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:139:0: 'ChenDalang15.T2_Growth_lower_top_all_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:140:0: 'ChenDalang15.T2_Growth_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:141:0: 'ChenDalang15.T2_Growth_three_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:142:0: 'ChenDalang15.lstConv_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:143:0: 'ChenDalang15.ofReal_stConv_le_lstConv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:144:0: 'ChenDalang15.ofReal_stConv_eq_lstConv_of_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:145:0: 'ChenDalang15.lstConv_ofReal_K_L_zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:146:0: 'ChenDalang15.lstConv_ofReal_L_le_BCoeff_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:147:0: 'ChenDalang15.Stoch.walshL2_isWalshIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:148:0: 'ChenDalang15.Stoch.isWalshIntegral_eq_walshL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:149:0: 'ChenDalang15.Stoch.exists_isWalshIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:150:0: 'ChenDalang15.Stoch.exists_augmentedWhiteNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:151:0: 'ChenDalang15.Stoch.rho_zero_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:152:0: 'ChenDalang15.Stoch.isRandomFieldSolution_rho_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:153:0: 'ChenDalang15.Stoch.not_isRandomFieldSolution_notAdapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:154:0: 'ChenDalang15.Stoch.not_isRandomFieldSolution_J0_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:155:0: 'ChenDalang15.heatCausalKernel_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:156:0: 'ChenDalang15.kernelVariance_heatCausalKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:157:0: 'ChenDalang15.kernelVariance_heatCausalKernel_det_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:158:0: 'ChenDalang15.exists_predictable_modification_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:159:0: 'ChenDalang15.Stoch.lintegral_sq_isWalshIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:160:0: 'ChenDalang15.Stoch.lintegral_sq_integralField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:161:0: 'ChenDalang15.Stoch.integral_mul_integralField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:162:0: 'ChenDalang15.Stoch.walshMeanZero_of_isWalshIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:163:0: 'ChenDalang15.Stoch.momentFn_two_eq_renewal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:164:0: 'ChenDalang15.MomentTheorems.renewal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:165:0: 'ChenDalang15.MomentTheorems.renewal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:166:0: 'ChenDalang15.MomentTheorems.secondMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:167:0: 'ChenDalang15.MomentTheorems.eq_zero_of_le_lstConv_L_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:168:0: 'ChenDalang15.Stoch.secondMoment_upper_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:169:0: 'ChenDalang15.Stoch.secondMoment_lower_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:170:0: 'ChenDalang15.Stoch.secondMoment_eq_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:171:0: 'ChenDalang15.Stoch.solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:172:0: 'ChenDalang15.Stoch.upperGrowthIndex_le_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:173:0: 'ChenDalang15.Stoch.lowerGrowthIndex_ge_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:174:0: 'ChenDalang15.Stoch.P2_Ex_Exp_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:175:0: 'ChenDalang15.Stoch.T2_Growth_three_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:177:0: 'ChenDalang15.Stoch.secondMoment_eq_quasilinear_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:179:0: 'ChenDalang15.NonAdaptedFixture.futureNoiseField_not_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:180:0: 'ChenDalang15.NonAdaptedFixture.futureNoiseField_not_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:183:0: 'ChenDalang15.Stoch.PicardStep.momentFn_sub_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:184:0: 'ChenDalang15.Stoch.PicardStep.momentFn_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:185:0: 'ChenDalang15.Stoch.PicardStep.momentFn_sub_J0_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:186:0: 'ChenDalang15.Stoch.PicardStep.first_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:187:0: 'ChenDalang15.Picard.iterate_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:188:0: 'ChenDalang15.Picard.iterate_difference_le_BCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:189:0: 'ChenDalang15.Picard.difference_base_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:190:0: 'ChenDalang15.Picard.exists_predictable_solution₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:191:0: 'ChenDalang15.Picard.exists_predictable_solution₀_of_separate_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:192:0: 'ChenDalang15.Picard.exists_predictable_step_with_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:193:0: 'ChenDalang15.Picard.exists_predictable_iterates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:194:0: 'ChenDalang15.Picard.limit_of_iterates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:195:0: 'ChenDalang15.Picard.measurable_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:196:0: 'ChenDalang15.Picard.measurable_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:197:0: 'ChenDalang15.Picard.measurable_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:198:0: 'ChenDalang15.Picard.source_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:199:0: 'ChenDalang15.Picard.majorant_eq_secondMomentExpr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:200:0: 'ChenDalang15.Picard.majorant_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:201:0: 'ChenDalang15.Picard.remainder_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:202:0: 'ChenDalang15.Picard.majorant_forward_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:203:0: 'ChenDalang15.Stoch.PicardStep.momentFn_two_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:204:0: 'ChenDalang15.Stoch.PicardStep.momentFn_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:205:0: 'ChenDalang15.Stoch.PicardStep.preserves_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:206:0: 'ChenDalang15.Picard.solution₀_of_predictable_fixed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:207:0: 'ChenDalang15.Picard.kernelField_heat_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:208:0: 'ChenDalang15.Picard.exists_predictable_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:209:0: 'ChenDalang15.Picard.measurable_momentFn_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:210:0: 'ChenDalang15.Picard.lstConv_tendsto_zero_of_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:211:0: 'ChenDalang15.Picard.step_tendsto_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:212:0: 'ChenDalang15.Picard.eLpNorm_two_le_of_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:213:0: 'ChenDalang15.Picard.tsum_eLpNorm_two_lt_top_of_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:214:0: 'ChenDalang15.Picard.tsum_eLpNorm_two_lt_top_of_BCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:215:0: 'ChenDalang15.Picard.memLp_two_of_BCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:216:0: 'ChenDalang15.Picard.kernelVariance_le_lstConv_of_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:217:0: 'ChenDalang15.Picard.kernelVariance_rho_le_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:218:0: 'ChenDalang15.Picard.kernelVariance_rho_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:221:0: 'ChenDalang15.S4CompactMajorant.majorant_le_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:222:0: 'ChenDalang15.S4CompactMajorant.continuousAt_J0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:223:0: 'ChenDalang15.S4CompactMajorant.continuousAt_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:224:0: 'ChenDalang15.S4CompactMajorant.exists_bound_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:225:0: 'ChenDalang15.S4GaussianMargin.G_sq_le_future_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:226:0: 'ChenDalang15.S4IntegralIncrements.enorm_sub_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:227:0: 'ChenDalang15.S4IntegralIncrements.enorm_sub_sq_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:228:0: 'ChenDalang15.S4SolutionContinuity.measurable_coefficient_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:229:0: 'ChenDalang15.S4SolutionContinuity.exists_coefficient_bound_rect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:230:0: 'ChenDalang15.S4SolutionContinuity.coefficient_weighted_variance_lt_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:231:0: 'ChenDalang15.S4SolutionContinuity.continuousOn_integralField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:232:0: 'ChenDalang15.S4SolutionContinuity.solution_of_solution₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:233:0: 'ChenDalang15.S4SolutionContinuity.exists_predictable_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:234:0: 'ChenDalang15.S4SolutionContinuity.exists_predictable_solution_of_separate_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:235:0: 'ChenDalang15.S4WeightedKernel.tendsto_weighted_sq_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:236:0: 'ChenDalang15.S5GrowthConsequences.lowerGrowthIndex_ge_all_p_of_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:237:0: 'ChenDalang15.S5GrowthConsequences.growthIndices_eq_top_all_p_of_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:238:0: 'ChenDalang15.S5GrowthConsequences.quasilinear_growthIndices_eq_top_all_p_of_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:239:0: 'ChenDalang15.S5GrowthConsequences.quasilinear_growthIndices_eq_of_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ChenDalang15/Axioms.lean:242:0: 'ChenDalang15.S5Headlines.T2_ExUni_p2_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:243:0: 'ChenDalang15.S5Headlines.T2_Growth_one_zero_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:244:0: 'ChenDalang15.S5Headlines.T2_Growth_one_top_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:245:0: 'ChenDalang15.S5Headlines.T2_Growth_two_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:246:0: 'ChenDalang15.S5Headlines.T2_Growth_three_zero_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:247:0: 'ChenDalang15.S5Headlines.T2_Growth_three_top_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:248:0: 'ChenDalang15.S5Headlines.P2_Ex_Exp_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:249:0: 'ChenDalang15.S5Headlines.exists_dirac_pam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:250:0: 'ChenDalang15.HeatCausalKernel.heatK_eq_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:251:0: 'ChenDalang15.HeatCausalKernel.timeSpaceVolume_eq_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChenDalang15/Axioms.lean:253:0: 'ChenDalang15.S5MomentHeadline.T2_ExUni_secondMoment_headline' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9136/9137] Built CD2015Solution (5.6s)
+Build completed successfully (9137 jobs).
+lean-pkg-build: end
+claim-axioms: ChenDalang15.G_eq_formula Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_rpow_mul_sub_rpow Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L_eq_L_zero_mul_BCoeff Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.summable_BCoeff_rpow Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Phi_eq_erf Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.hasSum_pow_div_Gamma Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_exp_mul_Phi Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_exp_mul_Phi_false_of_neg Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.hasSum_L Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.K_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.K_conv_L_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.one_conv_K Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.P2K_L_closed_form Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.P2K_hasSum Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.P2K_K_closed_form Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.P2K_resolvent Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.P2K_summable Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.E2H_closed_form Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.LA_Phi_E Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.LA_Phi_E_false_at_neg_one Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_G_mul_G_time Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_G_div_sqrt Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_G_div_sqrt_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_G_time Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_integral_G_mul_G Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_integral_G_mul_G_diag Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_H_add_one_mul_G Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_one_conv_K_add_one_mul_G Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_IntHG_BC Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_IntHG_BC_t_zero_junk Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_TP_Delta_BC Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_TP_Delta_BC_false_of_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_lower Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_lower_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_upper Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_Growth Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_pLbd Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_MaxGGE Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_G_J0 Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_G_conv Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.upperGrowthIndex_le_piecewise Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.exExp_lowerIndex_of_envelope Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.exExp_growth_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.C2_SecMom_Lebesgue Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.C2_TP_Lebesgue_integral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.C2_TP_Lebesgue_diag Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.C2_TP_Lebesgue_false Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.C2_SecMom_Delta Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.C2_TP_Delta Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integral_exp_mul_abs_mul_G Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.strictConvexOn_Eac Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_le_exp_neg_abs Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.logRel_sInf Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.logRel_inf_claim_false Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.logRel_isGreatest Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.J0_exp_measure Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.exExp_envelope_of_secondMoment Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.P2_Ex_Exp_lower Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.P2_Ex_Exp Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_MaxGGE_cases Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.G_sq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.one_div_le_log_div_div_sub Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.logRel_antitoneOn Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.logRel_tendsto Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_zero_beta Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.integrable_exp_mul_abs_mul_G Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_hasDerivAt Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_hasDerivAt_deriv Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.exp_mul_abs_le_Eac Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_lt_exp_add_exp Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Phi_mul_sqrt_Eac_two_mul_le_Eac Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_zero_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.isLeast_Eac_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.one_lt_Eac_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.antitoneOn_Eac_Ici Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.monotoneOn_Eac_Iic Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_le_Eac_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.isGreatest_Eac_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_zero_lt_one Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_hasDerivAt_deriv_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_deriv2_zero_pos Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_deriv2_zero_neg Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Eac_hasDerivAt_a Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.monotoneOn_Eac_a Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.antitoneOn_Eac_a Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentBridge.stConv_J0_sq_K_eq_lintegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentBridge.lintegral_J0_sq_K_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentBridge.integrable_J0_sq_K Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_upper_lintegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.P2_Ex_Exp_lintegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_A Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_L0 Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_L0_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_tempered Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.L2_InDt_stConv Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S1Glue.integrable_exp_neg_sq_iff Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S1Glue.isGaussianTempered_of_integrable_exp Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_lower_all_p Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_lower_top_all_p Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_three Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.T2_Growth_three_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.lstConv_assoc Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.ofReal_stConv_le_lstConv Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.ofReal_stConv_eq_lstConv_of_integrable Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.lstConv_ofReal_K_L_zero_add Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.lstConv_ofReal_L_le_BCoeff_mul Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.walshL2_isWalshIntegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.isWalshIntegral_eq_walshL2 Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.exists_isWalshIntegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.exists_augmentedWhiteNoise Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.rho_zero_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.isRandomFieldSolution_rho_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.not_isRandomFieldSolution_notAdapted Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.not_isRandomFieldSolution_J0_add_one Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.heatCausalKernel_K Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.kernelVariance_heatCausalKernel Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.kernelVariance_heatCausalKernel_det_iter Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.exists_predictable_modification_heat Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.lintegral_sq_isWalshIntegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.lintegral_sq_integralField Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.integral_mul_integralField Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.walshMeanZero_of_isWalshIntegral Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.momentFn_two_eq_renewal Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentTheorems.renewal_lower Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentTheorems.renewal_upper Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentTheorems.secondMoment_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.MomentTheorems.eq_zero_of_le_lstConv_L_zero Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.secondMoment_upper_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.secondMoment_lower_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.secondMoment_eq_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.solution_unique Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.upperGrowthIndex_le_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.lowerGrowthIndex_ge_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.P2_Ex_Exp_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.T2_Growth_three_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.secondMoment_eq_quasilinear_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.NonAdaptedFixture.futureNoiseField_not_measurable Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.NonAdaptedFixture.futureNoiseField_not_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.momentFn_sub_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.momentFn_sub_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.momentFn_sub_J0_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.first_difference_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.iterate_difference_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.iterate_difference_le_BCoeff Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.difference_base_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.exists_predictable_solution₀ Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.exists_predictable_solution₀_of_separate_constants Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.exists_predictable_step_with_bound Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.exists_predictable_iterates Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.limit_of_iterates Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.measurable_source Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.measurable_remainder Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.measurable_majorant Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.source_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.majorant_eq_secondMomentExpr Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.majorant_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.remainder_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.majorant_forward_invariant Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.momentFn_two_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.momentFn_two_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Stoch.PicardStep.preserves_majorant Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.solution₀_of_predictable_fixed_step Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.kernelField_heat_ae Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.exists_predictable_step Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.measurable_momentFn_two Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.lstConv_tendsto_zero_of_majorant Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.step_tendsto_L2 Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.eLpNorm_two_le_of_moment_bound Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.tsum_eLpNorm_two_lt_top_of_moment_bound Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.tsum_eLpNorm_two_lt_top_of_BCoeff Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.memLp_two_of_BCoeff Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.kernelVariance_le_lstConv_of_moment_le Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.kernelVariance_rho_le_remainder Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.Picard.kernelVariance_rho_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4CompactMajorant.majorant_le_envelope Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4CompactMajorant.continuousAt_J0 Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4CompactMajorant.continuousAt_envelope Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4CompactMajorant.exists_bound_rect Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4GaussianMargin.G_sq_le_future_of_far Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4IntegralIncrements.enorm_sub_sq_eq Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4IntegralIncrements.enorm_sub_sq_eq_prod Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.measurable_coefficient_moment Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.exists_coefficient_bound_rect Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.coefficient_weighted_variance_lt_top Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.continuousOn_integralField Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.solution_of_solution₀ Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.exists_predictable_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4SolutionContinuity.exists_predictable_solution_of_separate_constants Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S4WeightedKernel.tendsto_weighted_sq_difference Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5GrowthConsequences.lowerGrowthIndex_ge_all_p_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5GrowthConsequences.growthIndices_eq_top_all_p_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5GrowthConsequences.quasilinear_growthIndices_eq_top_all_p_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5GrowthConsequences.quasilinear_growthIndices_eq_of_solution Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.T2_ExUni_p2_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.T2_Growth_one_zero_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.T2_Growth_one_top_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.T2_Growth_two_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.T2_Growth_three_zero_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.T2_Growth_three_top_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.P2_Ex_Exp_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5Headlines.exists_dirac_pam Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_ExUni_p2_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_Growth_one_zero_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_Growth_one_top_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_Growth_two_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_Growth_three_zero_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_Growth_three_top_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.P2_Ex_Exp_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.HeatCausalKernel.heatK_eq_upstream Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.HeatCausalKernel.timeSpaceVolume_eq_upstream Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang15.S5MomentHeadline.T2_ExUni_secondMoment_headline Classical.choice,Quot.sound,propext
+claim-axioms: ChenDalang2015.T2_ExUni_secondMoment_headline Classical.choice,Quot.sound,propext
+claim-axioms-done: 216
+sorry-count: 0
+axioms: Classical.choice,Quot.sound,propext
+generated-at: 2026-11-30T12:15:26Z

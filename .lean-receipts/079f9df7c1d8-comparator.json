@@ -1,0 +1,121 @@
+{
+  "build_provenance": {
+    "compiled": true,
+    "modules_built": 81,
+    "prebuilt": false,
+    "source": null
+  },
+  "commit": "079f9df7c1d80879bf9e7b40efd3fe9f268174d4",
+  "configs": [
+    {
+      "challenge_module": "CD2015Challenge",
+      "definition_names": [],
+      "log": ".lean-receipts/079f9df7c1d8-comparator-comparator_config-chen-dalang-2015.log",
+      "log_sha256": "caf61df7c7ac533a60235144fee054bd0c974614f282e2afb79341192ebbae67",
+      "path": "comparator/config-chen-dalang-2015.json",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "result": "pass",
+      "sha256": "c3e1afe52f6e3ed9da391a560951a6eb2e3d6e2bb7aff8cf83bb59c1b806010f",
+      "solution_module": "CD2015Solution",
+      "theorem_names": [
+        "ChenDalang2015.P2K_L_closed_form",
+        "ChenDalang2015.P2K_hasSum",
+        "ChenDalang2015.P2K_K_closed_form",
+        "ChenDalang2015.P2K_resolvent",
+        "ChenDalang2015.P2K_summable",
+        "ChenDalang2015.E2H_closed_form",
+        "ChenDalang2015.LA_Phi_E",
+        "ChenDalang2015.LA_Phi_E_false_at_neg_one",
+        "ChenDalang2015.T2_ExUni_p2_headline",
+        "ChenDalang2015.T2_Growth_one_zero_headline",
+        "ChenDalang2015.T2_Growth_one_top_headline",
+        "ChenDalang2015.T2_Growth_two_headline",
+        "ChenDalang2015.T2_Growth_three_zero_headline",
+        "ChenDalang2015.T2_Growth_three_top_headline",
+        "ChenDalang2015.P2_Ex_Exp_headline",
+        "ChenDalang2015.T2_ExUni_secondMoment_headline"
+      ]
+    }
+  ],
+  "generated_at": "2026-11-30T12:04:45+00:00",
+  "host": "h-f985343177f7",
+  "host_label": "h-f985343177f7",
+  "host_policy": "host h-f985343177f7 listed in COMPARATOR_RECEIPT_ALLOWED_HOSTS",
+  "job_id": "local-h-f985343177f7-68491-20261130T120445Z",
+  "judges": 1,
+  "lean_threads": null,
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mechanism": "toolchain",
+  "olean_manifest": {
+    "captured": "build",
+    "files": 159,
+    "lake_manifest_sha256": "23e6801b35b58d7e81615c53fc998b80ca4e2c6ba67268ef885458661338b237",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "schema": "olean-manifest/1",
+    "sha256": "9322d36cd46fa252ec9741655be6695710e526d3d5af467f9ca8c492c4aaef68"
+  },
+  "producer": {
+    "bytecode_files": 85,
+    "bytecode_sha256": "cbd4df8f900676d0d04b7c3f022c01ca7d5f19f5febba8dc5fe6ae13999491aa",
+    "bytecode_tag": "cpython-312",
+    "commit": null,
+    "dirty": null,
+    "install": "installed",
+    "lean_pkg": "0.30.0",
+    "other_bytecode_files": 0,
+    "python": "3.12.3",
+    "source_files": 101,
+    "sources_sha256": "ea960a07ad89b9591dadf68f928d120587eb1cf92fc90e0abd4a4530ae507ce2"
+  },
+  "result": "pass",
+  "schema": "comparator-receipt/2",
+  "stack_limit": {
+    "hard_kb": "unlimited",
+    "soft_kb": 8192,
+    "source": "inherited"
+  },
+  "stages": [
+    {
+      "exit": 0,
+      "stage": "checkout",
+      "status": "ok",
+      "wall_s": 37.972
+    },
+    {
+      "exit": 0,
+      "stage": "cache-get",
+      "status": "ok",
+      "wall_s": 29.633
+    },
+    {
+      "exit": 0,
+      "stage": "build",
+      "status": "ok",
+      "wall_s": 230.292
+    },
+    {
+      "exit": 0,
+      "stage": "comparator",
+      "status": "ok",
+      "wall_s": 280.01
+    }
+  ],
+  "toolchain_resolution": {
+    "lake": "<elan>/bin/lake",
+    "source": "elan",
+    "version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)"
+  },
+  "tools": {
+    "con-ron_sha256": "60f4ca9fb9436c323789fa49aae33af6dcd1b9b54b43a66b461779ce79fd8eec",
+    "lake_sha256": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "leanchecker_sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+    "leanexport_sha256": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
+    "nanoda_bin_sha256": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+  },
+  "unit_size": null
+}
